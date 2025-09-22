@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global English Academy - Master English Today</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            color: #1a237e; /* Dark Blue */
+        }
+
+        section p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto 40px auto;
+        }
+        
+        .section-image {
+            width: 100%;
+            max-width: 800px;
+            height: auto;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Header / Hero Section */
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        header h1 { /* Headline */
+            font-size: 3.5em;
+            margin: 0;
+        }
+
+        header p { /* Subheadline */
+            font-size: 1.5em;
+            margin: 20px 0 40px 0;
+            font-weight: 300;
+        }
+
+        .cta-button { /* Call to Action Button */
+            background-color: #ffab40; /* Amber */
+            color: #1a237e;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 1.2em;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #ffd180;
+            transform: translateY(-3px);
+        }
+
+        /* Benefit Section */
+        .benefit-grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .benefit-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            width: 300px;
+        }
+        .benefit-card h3 {
+            color: #1a237e;
+            font-size: 1.5em;
+        }
+
+        /* Testimonials Section */
+        .testimonial-card {
+            background: #e3f2fd; /* Light Blue */
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 700px;
+            margin: 0 auto;
+            border-left: 5px solid #1a237e;
+        }
+        .testimonial-card p.quote {
+            font-style: italic;
+            font-size: 1.2em;
+        }
+        .testimonial-card p.author {
+            font-weight: bold;
+            margin-top: 20px;
+            color: #1a237e;
+        }
+        
+        /* Featured Programs */
+        #programs {
+            background: white;
+        }
+        .program-card {
+             background: #f9f9f9;
+             border-radius: 10px;
+             padding: 20px;
+             margin-bottom: 20px;
+        }
+        .program-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        /* Bonus Section */
+        #bonus {
+            background-color: #1a237e;
+            color: white;
+        }
+        #bonus h2 {
+            color: white;
+        }
+        #bonus .cta-button {
+             background-color: #ffab40;
+             color: #1a237e;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        footer a {
+            color: #ffab40;
+            text-decoration: none;
+        }
+        footer .footer-info {
+            margin-top: 20px;
+            font-size: 0.9em;
+            opacity: 0.7;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Unlock Your World with English</h1>
+        <p>Gain the confidence to communicate globally. Your journey to fluency starts here.</p>
+        <a href="#contact" class="cta-button">Start Your Free Trial</a>
+    </header>
+
+    <main>
+        <section id="benefits">
+            <div class="container">
+                <h2>Why Choose Us?</h2>
+                <p>We provide more than just lessons; we offer an immersive experience that builds real-world skills and confidence.</p>
+                <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Students collaborating happily" class="section-image">
+                <div class="benefit-grid">
+                    <div class="benefit-card">
+                        <h3>Expert Tutors</h3>
+                        <p>Learn from certified, native-speaking instructors with years of teaching experience.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h3>Flexible Schedule</h3>
+                        <p>Choose from a wide range of class times and formats, including online and in-person sessions.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h3>Proven Curriculum</h3>
+                        <p>Our curriculum is designed to accelerate your learning and focus on practical communication skills.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials">
+            <div class="container">
+                <h2>What Our Students Say</h2>
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80" alt="A happy student looking at a laptop" class="section-image">
+                <div class="testimonial-card">
+                    <p class="quote">"This course completely changed my career prospects. I can now confidently lead meetings with my international colleagues. Thank you!"</p>
+                    <p class="author">- Maria S., Marketing Manager</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="programs">
+            <div class="container">
+                <h2>Our Featured Programs</h2>
+                <p>We have a program for every goal and every level.</p>
+                <div class="benefit-grid">
+                    <div class="program-card">
+                        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1632&q=80" alt="Business professionals in a meeting">
+                        <h3>Business English</h3>
+                        <p>Master the language of the corporate world, from presentations to negotiations.</p>
+                    </div>
+                    <div class="program-card">
+                        <img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="People having a casual conversation">
+                        <h3>Conversational Fluency</h3>
+                        <p>Develop natural, confident speaking skills for everyday situations and travel.</p>
+                    </div>
+                    <div class="program-card">
+                        <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Student studying for an exam">
+                        <h3>IELTS & TOEFL Prep</h3>
+                        <p>Achieve your target score with our focused, strategy-based test preparation courses.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="bonus">
+            <div class="container">
+                <h2>Today's Registration Bonus!</h2>
+                <img src="https://images.unsplash.com/photo-1599508704512-2f19efd1e35f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1587&q=80" alt="A special gift box" class="section-image" style="max-width: 400px;">
+                <p>Register for any program today and receive a <strong>FREE 1-on-1 private tutoring session</strong> and access to our exclusive digital library for one year!</p>
+                <a href="#contact" class="cta-button">Claim Your Bonus Now</a>
+            </div>
+        </section>
+
+        <section id="closing">
+            <div class="container">
+                <h2>Your Future Awaits</h2>
+                <p>Don't let language be a barrier to your dreams. The next intake is filling up fast, and there are limited spots available. Take the first step today.</p>
+                <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" alt="Two people shaking hands on a deal" class="section-image">
+                <a href="#contact" class="cta-button">Enroll Now</a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Have questions? Follow us or send us an email!</p>
+            <p>
+                <strong>Instagram:</strong> <a href="#">@GlobalEnglishAcademy</a><br>
+                <strong>Email:</strong> <a href="mailto:contact@globalenglish.co">contact@globalenglish.co</a>
+            </p>
+            <div class="footer-info">
+                © 2025 Global English Academy. All Rights Reserved.
+                <br>
+                <strong>Indrawan ESP 7A</strong>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
